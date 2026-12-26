@@ -1,0 +1,27 @@
+{
+  "name": "サンカン｜授業参観の案内と来校者数",
+  "short_name": "サンカン",
+  "description": "参観日：日付・題名・受付の時刻と場所・駐車場や上ばきなどの注意、時間（例：5時間目 13:45〜14:35）。授業：学級×時間に教科・内容（ひと言）・場所（体育館・理科室など）。案内：保護者向けの案内文（時間割の表つき）をA4で印刷、学級通",
+  "id": "/sankan/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#db2777",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
